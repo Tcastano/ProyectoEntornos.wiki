@@ -1,2 +1,2 @@
 # Calculadora
-### Funcionamiento prncipal de la calculadora
+### Funcionamiento principal de la calculadora
