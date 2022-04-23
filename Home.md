@@ -8,5 +8,5 @@ Hemos realizado una calculadora funcional con HTML, CSS y JavaScript. Aquí se e
 <br><br>
 ·[Especificaciones](https://github.com/Tcastano/ProyectoEntornos.wiki.git)
 <br><br>
-·[Componentes](https://github.com/Tcastano/ProyectoEntornos.wiki.git)
+·[Componentes](https://github.com/Tcastano/ProyectoEntornos/wiki/Componentes/_edit)
 
