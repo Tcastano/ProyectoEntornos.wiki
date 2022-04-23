@@ -1,0 +1,2 @@
+Hemos realizado una calculadora con HTML, CSS y JavaScript. También hemos hecho el testing de las operaciones a realizar por la calculadora.
+Se tarta de una calculadora simple que realiza las operaciones básicas (suma, resta, multiplicación y división).
