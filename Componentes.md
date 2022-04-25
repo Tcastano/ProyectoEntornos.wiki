@@ -12,5 +12,5 @@ Dentro de la carpeta de testing se encuentra el testing realizado al archivo Jav
 ## [HTML](https://github.com/Tcastano/ProyectoEntornos/blob/main/Index.html)
 Contiene el archivo HTML, el cuál permite la interacción con la aplicación, con un estilo único y reconocible.
 
-## [CSS] (https://github.com/Tcastano/ProyectoEntornos/blob/main/css.css)
+## [CSS](https://github.com/Tcastano/ProyectoEntornos/blob/main/css.css)
 En ella se dispone del archivo CSS, que establece el comportamiento de la estructura del HTML dándole su original diseño: La calculadora se ajusta a cualquier formato de pantalla ya que dispone de un diseño responsive modificaciones o creaciones de teclas.
